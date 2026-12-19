@@ -9,8 +9,8 @@
     "lint": "next lint"
   },
   "dependencies": {
-    "@clerk/backend": "^0.30.3",
-    "@clerk/nextjs": "^4.25.3",
+    "@clerk/backend": "^3.41.0",
+    "@clerk/nextjs": "^7.15.3",
     "@neondatabase/serverless": "^0.6.0",
     "@radix-ui/react-dialog": "^1.0.5",
     "@radix-ui/react-separator": "^1.0.3",
